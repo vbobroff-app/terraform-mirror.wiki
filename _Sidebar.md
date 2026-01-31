@@ -1,5 +1,5 @@
 ### 🌐 Language / Язык
-[English](Home‐EN) | [Русский](Home-RU)
+[English](Home‐EN) | [Русский](Home‐RU)
 
 ---
 
